@@ -1,0 +1,1 @@
+loadMatchSection("matchList", getRecentMatches, "recent");

@@ -1,0 +1,7 @@
+/* ===== Mobile and tablet changes ===== */
+@media (max-width: 768px) {
+  .hero { padding: 50px 0; }
+  .hero h1 { font-size: 2rem; }
+  .section { padding: 30px 0; }
+  .chart-box { height: 250px; }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Analytics | CricVerse</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body data-root="../" data-page="analytics">
+
+<!-- Navbar is inserted here by common.js -->
+<div id="navbar"></div>
+
+<section class="page-header">
+  <div class="container">
+    <h2>Match Analytics</h2>
+    <p class="muted mb-3">Runs, wickets, run rate and win probability, over by over.</p>
+    <a id="matchLink" href="match-details.html" class="btn btn-outline-blue">← Back to Match Centre</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <!-- Loading, error or empty message appears here -->
+    <div id="analyticsStatus"></div>
+
+    <!-- Everything below is hidden until the data is ready -->
+    <div id="analyticsContent" style="display:none">
+
+      <h3 class="section-title">Innings Summary</h3>
+      <div class="row g-4 mb-5" id="summaryCards"></div>
+
+      <h3 class="section-title">Over-by-Over Charts</h3>
+      <div class="mb-4" id="inningsButtons"></div>
+      <div class="row g-4 mb-5">
+        <div class="col-lg-6"><div class="cv-card"><h5>Runs per Over</h5><div class="chart-box"><canvas id="runsChart"></canvas></div></div></div>
+        <div class="col-lg-6"><div class="cv-card"><h5>Wickets per Over</h5><div class="chart-box"><canvas id="wicketsChart"></canvas></div></div></div>
+        <div class="col-12"><div class="cv-card"><h5>Run Rate (and required run rate, if any)</h5><div class="chart-box"><canvas id="runRateChart"></canvas></div></div></div>
+      </div>
+
+      <h3 class="section-title">Team Comparison and Momentum</h3>
+      <div class="row g-4 mb-5">
+        <div class="col-12"><div class="cv-card"><h5>Score Progression (all innings)</h5><div class="chart-box"><canvas id="scoreChart"></canvas></div></div></div>
+        <div class="col-12"><div class="cv-card"><h5>Match Momentum: Win Probability %</h5><div class="chart-box"><canvas id="winChart"></canvas></div></div></div>
+      </div>
+
+      <h3 class="section-title">Over-by-Over Summary</h3>
+      <p class="muted">Ball-by-ball result of every over for the innings selected above. <span class="ball-chip ball-four">4</span> four, <span class="ball-chip ball-six">6</span> six.</p>
+      <div class="over-scroll">
+        <div class="row g-3" id="overSummary"></div>
+      </div>
+
+      <div class="row g-4 mt-2" id="debugBox"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer is inserted here by common.js -->
+<div id="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/analytics.js"></script>
+</body>
+</html>

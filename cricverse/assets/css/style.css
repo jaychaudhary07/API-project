@@ -1,0 +1,56 @@
+/* ===== Global styles: colours, fonts, layout ===== */
+:root {
+  --bg: #0B1120;
+  --bg2: #17243A;
+  --card: #111C30;
+  --green: #22C55E;
+  --blue: #38BDF8;
+  --text: #F8FAFC;
+  --muted: #94A3B8;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+a { text-decoration: none; }
+.muted { color: var(--muted); }
+.section { padding: 50px 0; }
+.section-alt { background: var(--bg2); }
+.section-title {
+  font-weight: 700;
+  margin-bottom: 25px;
+  border-left: 4px solid var(--green);
+  padding-left: 12px;
+}
+/* Navbar */
+.navbar-custom {
+  background: var(--bg2);
+  border-bottom: 1px solid #22304a;
+}
+.navbar-custom .nav-link { color: var(--muted); }
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active { color: var(--green); }
+.logo-text { font-weight: 800; font-size: 1.5rem; color: var(--text); }
+.logo-text span { color: var(--green); }
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--bg2), var(--bg));
+  padding: 90px 0;
+}
+.hero h1 { font-size: 3rem; font-weight: 800; }
+.hero h1 span { color: var(--green); }
+.page-header { background: var(--bg2); padding: 40px 0; }
+/* Buttons */
+.btn-green {
+  background: var(--green);
+  color: #0B1120;
+  font-weight: 600;
+  border: none;
+}
+.btn-green:hover { background: #16a34a; color: #0B1120; }
+.btn-outline-blue { border: 1px solid var(--blue); color: var(--blue); }
+.btn-outline-blue:hover,
+.btn-outline-blue.active { background: var(--blue); color: #0B1120; }
+/* Footer */
+.footer { background: var(--bg2); border-top: 1px solid #22304a; padding: 30px 0; }
